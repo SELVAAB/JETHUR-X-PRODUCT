@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="73.097" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Users Management in Organization Module" name="Create, read, update, and delete a user" time="72.831">
+<system-out><![CDATA[
+Given the user has logged in with valid credentials.........................passed
+When the user lands on the organization strategic profile page..............passed
+Then the user clicks the "Organization" module and selects the "Users" option.passed
+And the user is redirected to the Users home page...........................passed
+And the user creates a new user using the "Add New User" option.............passed
+And the user verifies the created user details in the overview page.........passed
+And the user edits the existing user details in the update user side sheet..passed
+And the user deletes the existing user from the users list page.............passed
+]]></system-out>
+</testcase>
+</testsuite>
